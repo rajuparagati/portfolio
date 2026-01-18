@@ -192,3 +192,51 @@ footer {
   opacity: 1;
   transform: translateY(0);
 }
+@media (max-width: 600px) {
+
+  /* NAVBAR */
+  .navbar {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  /* HERO SECTION */
+  .hero {
+    padding: 140px 20px 60px;
+  }
+
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  /* SECTIONS */
+  .section {
+    padding: 60px 20px;
+  }
+
+  /* SKILLS */
+  .skills-grid span {
+    font-size: 0.9rem;
+    padding: 8px 12px;
+  }
+
+  /* PROJECT CARDS */
+  .project-card {
+    margin: 15px 10px;
+  }
+
+}
